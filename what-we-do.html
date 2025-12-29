@@ -1,0 +1,163 @@
+---
+layout: default
+title: What We Do
+description: Explore our services - coaching, facilitation, and organizational capacity building for nonprofit advocacy organizations.
+permalink: /what-we-do/
+---
+
+{% assign content = site.data.site_content.what_we_do %}
+
+<!-- Hero Section -->
+<section class="hero-gradient hero-pattern relative">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+    <div class="max-w-3xl">
+      <h1 class="text-4xl sm:text-5xl font-extrabold text-white leading-tight mb-6">
+        {{ content.hero.headline }}
+      </h1>
+      <p class="text-xl sm:text-2xl text-primary-100 leading-relaxed">
+        {{ content.hero.subheadline }}
+      </p>
+    </div>
+  </div>
+  <div class="absolute -bottom-1 left-0 right-0">
+    <svg viewBox="0 0 1440 60" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
+      <path d="M0 60V30C360 60 720 0 1080 30C1260 45 1350 60 1440 60H0Z" fill="white"/>
+    </svg>
+  </div>
+</section>
+
+<!-- Introduction -->
+<section class="py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mx-auto text-center">
+      <p class="text-xl text-gray-600 leading-relaxed">
+        {{ content.intro.text }}
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Services Sections -->
+{% for service in content.services %}
+<section id="{{ service.slug }}" class="py-20 {% cycle '', 'bg-gray-50', '' %}">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+      <!-- Service Info -->
+      <div class="{% cycle '', 'lg:order-2', '' %}">
+        <div class="inline-flex items-center px-4 py-2 bg-primary-100 text-primary-800 rounded-full text-sm font-semibold mb-6">
+          {% if service.slug == 'coaching' %}
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+          {% elsif service.slug == 'facilitation' %}
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+          </svg>
+          {% else %}
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+          </svg>
+          {% endif %}
+          Service
+        </div>
+        
+        <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-3">{{ service.title }}</h2>
+        <p class="text-xl text-primary-700 font-medium mb-6">{{ service.tagline }}</p>
+        <p class="text-lg text-gray-600 leading-relaxed mb-8">{{ service.description }}</p>
+        
+        <a href="{{ '/contact/' | relative_url }}" 
+           class="inline-flex items-center px-6 py-3 bg-primary-700 text-white font-semibold rounded-lg hover:bg-primary-800 transition-colors">
+          Discuss {{ service.title }}
+          <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+          </svg>
+        </a>
+      </div>
+      
+      <!-- Offerings & Outcomes -->
+      <div class="{% cycle '', 'lg:order-1', '' %} space-y-8">
+        <div class="bg-white rounded-2xl p-8 shadow-lg border border-gray-100">
+          <h3 class="text-lg font-bold text-gray-900 mb-6 flex items-center">
+            <span class="w-8 h-8 bg-primary-100 rounded-lg flex items-center justify-center mr-3">
+              <svg class="w-4 h-4 text-primary-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
+              </svg>
+            </span>
+            What We Offer
+          </h3>
+          <ul class="space-y-3">
+            {% for offering in service.offerings %}
+            <li class="flex items-start">
+              <svg class="w-5 h-5 text-primary-600 mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+              </svg>
+              <span class="text-gray-700">{{ offering }}</span>
+            </li>
+            {% endfor %}
+          </ul>
+        </div>
+        
+        <div class="bg-primary-50 rounded-2xl p-8">
+          <h3 class="text-lg font-bold text-gray-900 mb-6 flex items-center">
+            <span class="w-8 h-8 bg-primary-700 rounded-lg flex items-center justify-center mr-3">
+              <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+              </svg>
+            </span>
+            Outcomes You Can Expect
+          </h3>
+          <ul class="space-y-3">
+            {% for outcome in service.outcomes %}
+            <li class="flex items-start">
+              <svg class="w-5 h-5 text-primary-700 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+              </svg>
+              <span class="text-gray-700">{{ outcome }}</span>
+            </li>
+            {% endfor %}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endfor %}
+
+<!-- How We Work Section -->
+<section class="py-20 lg:py-28 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">{{ content.process.title }}</h2>
+      <p class="text-xl text-gray-600 max-w-2xl mx-auto">A collaborative process tailored to your needs</p>
+    </div>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      {% for step in content.process.steps %}
+      <div class="process-step text-center">
+        <div class="w-16 h-16 bg-primary-700 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg">
+          <span class="text-2xl font-bold text-white">{{ forloop.index }}</span>
+        </div>
+        <h3 class="text-xl font-bold text-gray-900 mb-3">{{ step.title }}</h3>
+        <p class="text-gray-600">{{ step.description }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="hero-gradient py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-3xl sm:text-4xl font-bold text-white mb-6">Ready to get started?</h2>
+    <p class="text-xl text-primary-100 mb-10 max-w-2xl mx-auto">
+      Let's discuss which services are right for your organization and design an engagement that meets your needs.
+    </p>
+    <a href="{{ '/contact/' | relative_url }}" 
+       class="btn-primary inline-flex items-center px-10 py-4 bg-white text-primary-800 font-bold rounded-lg text-lg hover:bg-primary-50">
+      Start a Conversation
+      <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+      </svg>
+    </a>
+  </div>
+</section>

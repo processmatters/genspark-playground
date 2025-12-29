@@ -1,0 +1,134 @@
+---
+layout: default
+title: Who We Are
+description: Learn about Process Matters - our story, values, and approach to helping nonprofit advocacy organizations build lasting capacity.
+permalink: /who-we-are/
+---
+
+{% assign content = site.data.site_content.who_we_are %}
+
+<!-- Hero Section -->
+<section class="hero-gradient hero-pattern relative">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+    <div class="max-w-3xl">
+      <h1 class="text-4xl sm:text-5xl font-extrabold text-white leading-tight mb-6">
+        {{ content.hero.headline }}
+      </h1>
+      <p class="text-xl sm:text-2xl text-primary-100 leading-relaxed">
+        {{ content.hero.subheadline }}
+      </p>
+    </div>
+  </div>
+  <div class="absolute -bottom-1 left-0 right-0">
+    <svg viewBox="0 0 1440 60" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
+      <path d="M0 60V30C360 60 720 0 1080 30C1260 45 1350 60 1440 60H0Z" fill="white"/>
+    </svg>
+  </div>
+</section>
+
+<!-- Our Story Section -->
+<section class="py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <div>
+        <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-8 accent-line">
+          {{ content.story.title }}
+        </h2>
+        {% for paragraph in content.story.paragraphs %}
+        <p class="text-lg text-gray-600 leading-relaxed mb-6">
+          {{ paragraph }}
+        </p>
+        {% endfor %}
+      </div>
+      <div class="relative">
+        <div class="bg-primary-100 rounded-3xl p-8 lg:p-12">
+          <div class="space-y-6">
+            <div class="flex items-start space-x-4">
+              <div class="w-12 h-12 bg-primary-700 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-1">Decades of Experience</h3>
+                <p class="text-gray-600">Deep roots in nonprofit leadership and organizational development</p>
+              </div>
+            </div>
+            <div class="flex items-start space-x-4">
+              <div class="w-12 h-12 bg-primary-700 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-1">Movement-Minded</h3>
+                <p class="text-gray-600">We understand advocacy because we've done it ourselves</p>
+              </div>
+            </div>
+            <div class="flex items-start space-x-4">
+              <div class="w-12 h-12 bg-primary-700 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-1">Purpose-Driven</h3>
+                <p class="text-gray-600">Committed to organizations making the world better</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Values Section -->
+<section class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">{{ content.values.title }}</h2>
+      <p class="text-xl text-gray-600 max-w-2xl mx-auto">The principles that guide everything we do</p>
+    </div>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      {% for value in content.values.items %}
+      <div class="feature-card bg-white rounded-xl p-8 shadow-sm">
+        <h3 class="text-xl font-bold text-gray-900 mb-3">{{ value.title }}</h3>
+        <p class="text-gray-600 leading-relaxed">{{ value.description }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Approach Section -->
+<section class="py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-8 accent-line accent-line-center">
+        {{ content.approach.title }}
+      </h2>
+      <p class="text-xl text-gray-600 leading-relaxed">
+        {{ content.approach.text }}
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="hero-gradient py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-3xl sm:text-4xl font-bold text-white mb-6">Let's work together</h2>
+    <p class="text-xl text-primary-100 mb-10 max-w-2xl mx-auto">
+      We'd love to learn about your organization and explore how we can support your mission.
+    </p>
+    <a href="{{ '/contact/' | relative_url }}" 
+       class="btn-primary inline-flex items-center px-10 py-4 bg-white text-primary-800 font-bold rounded-lg text-lg hover:bg-primary-50">
+      Get in Touch
+      <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+      </svg>
+    </a>
+  </div>
+</section>

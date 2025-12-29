@@ -1,0 +1,59 @@
+# ==============================================================================
+# PROCESS MATTERS - Site Configuration
+# ==============================================================================
+# This file contains the main configuration for your Jekyll site.
+# Edit the values below to customize your website.
+# ==============================================================================
+
+# Site Settings
+title: Process Matters
+tagline: Aligning People with Purpose
+description: >-
+  Process Matters helps nonprofit advocacy groups build capacity to create 
+  positive change in the world through coaching, facilitation, and 
+  organizational development.
+
+# Contact Information (edit these to update across the site)
+email: hello@processmatters.com
+phone: "(555) 123-4567"
+address: "123 Impact Street, Suite 100, Washington, DC 20001"
+
+# Social Media (leave blank if not used)
+linkedin: "https://linkedin.com/company/processmatters"
+twitter: ""
+facebook: ""
+
+# Brand Colors (for reference - actual colors are in CSS)
+# Primary Blue: #1e40af (blue-800)
+# Accent Blue: #3b82f6 (blue-500)
+
+# ==============================================================================
+# Technical Settings (generally don't need to edit below this line)
+# ==============================================================================
+
+# Build settings
+markdown: kramdown
+permalink: pretty
+
+# GitHub Pages settings
+baseurl: "" # Update this if deploying to a subdirectory
+url: "" # Your site URL (e.g., https://processmatters.org)
+
+# Collections
+collections:
+  services:
+    output: false
+
+# Exclude from build
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - README.md
+  - LICENSE
+
+# Plugins for GitHub Pages
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

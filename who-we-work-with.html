@@ -1,0 +1,191 @@
+---
+layout: default
+title: Who We Work With
+description: Learn about the nonprofit advocacy organizations we partner with and discover if Process Matters is the right fit for your organization.
+permalink: /who-we-work-with/
+---
+
+{% assign content = site.data.site_content.who_we_work_with %}
+
+<!-- Hero Section -->
+<section class="hero-gradient hero-pattern relative">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+    <div class="max-w-3xl">
+      <h1 class="text-4xl sm:text-5xl font-extrabold text-white leading-tight mb-6">
+        {{ content.hero.headline }}
+      </h1>
+      <p class="text-xl sm:text-2xl text-primary-100 leading-relaxed">
+        {{ content.hero.subheadline }}
+      </p>
+    </div>
+  </div>
+  <div class="absolute -bottom-1 left-0 right-0">
+    <svg viewBox="0 0 1440 60" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
+      <path d="M0 60V30C360 60 720 0 1080 30C1260 45 1350 60 1440 60H0Z" fill="white"/>
+    </svg>
+  </div>
+</section>
+
+<!-- Introduction -->
+<section class="py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl">
+      <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-6 accent-line">
+        {{ content.intro.title }}
+      </h2>
+      <p class="text-xl text-gray-600 leading-relaxed">
+        {{ content.intro.text }}
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Sectors Section -->
+<section class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">{{ content.sectors.title }}</h2>
+      <p class="text-xl text-gray-600">Working across the spectrum of social change</p>
+    </div>
+    
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+      {% for sector in content.sectors.items %}
+      <div class="bg-white rounded-xl p-4 text-center shadow-sm border border-gray-100 hover:shadow-md hover:border-primary-200 transition-all">
+        <span class="text-gray-700 font-medium text-sm">{{ sector }}</span>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Organization Types -->
+<section class="py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">{{ content.org_types.title }}</h2>
+      <p class="text-xl text-gray-600">From grassroots groups to national organizations</p>
+    </div>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      {% for org in content.org_types.items %}
+      <div class="card-hover bg-white rounded-2xl p-6 shadow-lg border border-gray-100 text-center">
+        <div class="w-16 h-16 bg-primary-100 rounded-2xl flex items-center justify-center mx-auto mb-6">
+          {% if forloop.index == 1 %}
+          <svg class="w-8 h-8 text-primary-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+          </svg>
+          {% elsif forloop.index == 2 %}
+          <svg class="w-8 h-8 text-primary-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+          </svg>
+          {% elsif forloop.index == 3 %}
+          <svg class="w-8 h-8 text-primary-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/>
+          </svg>
+          {% else %}
+          <svg class="w-8 h-8 text-primary-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+          {% endif %}
+        </div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2">{{ org.title }}</h3>
+        <p class="text-gray-600 text-sm">{{ org.description }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Ideal Client Section -->
+<section class="py-20 bg-primary-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <div>
+        <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-8 accent-line">
+          {{ content.ideal_client.title }}
+        </h2>
+        <ul class="space-y-4">
+          {% for item in content.ideal_client.items %}
+          <li class="flex items-start">
+            <div class="w-8 h-8 bg-primary-700 rounded-full flex items-center justify-center mr-4 mt-0.5 flex-shrink-0">
+              <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+              </svg>
+            </div>
+            <span class="text-lg text-gray-700">{{ item }}</span>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+      
+      <div class="bg-white rounded-3xl p-8 lg:p-12 shadow-xl">
+        <div class="text-center">
+          <div class="w-20 h-20 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-6">
+            <svg class="w-10 h-10 text-primary-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <h3 class="text-2xl font-bold text-gray-900 mb-4">Not sure if we're a fit?</h3>
+          <p class="text-gray-600 mb-8">
+            We're happy to have a no-obligation conversation to explore whether Process Matters is the right partner for your organization.
+          </p>
+          <a href="{{ '/contact/' | relative_url }}" 
+             class="inline-flex items-center px-8 py-4 bg-primary-700 text-white font-semibold rounded-lg hover:bg-primary-800 transition-colors">
+            Let's Talk
+            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">What Our Partners Say</h2>
+      <p class="text-xl text-gray-600">Hear from organizations we've worked with</p>
+    </div>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      {% for testimonial in content.testimonials %}
+      <div class="bg-white rounded-2xl p-8 shadow-lg border border-gray-100">
+        <div class="testimonial-quote">
+          <p class="text-lg text-gray-700 leading-relaxed mb-6">
+            "{{ testimonial.quote }}"
+          </p>
+          <div class="flex items-center">
+            <div class="w-12 h-12 bg-primary-700 rounded-full flex items-center justify-center mr-4">
+              <span class="text-white font-bold">{{ testimonial.author | slice: 0 }}</span>
+            </div>
+            <div>
+              <p class="font-semibold text-gray-900">{{ testimonial.author }}</p>
+              <p class="text-gray-600 text-sm">{{ testimonial.organization }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="hero-gradient py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-3xl sm:text-4xl font-bold text-white mb-6">Join the organizations creating positive change</h2>
+    <p class="text-xl text-primary-100 mb-10 max-w-2xl mx-auto">
+      Let's explore how Process Matters can help strengthen your organization and amplify your impact.
+    </p>
+    <a href="{{ '/contact/' | relative_url }}" 
+       class="btn-primary inline-flex items-center px-10 py-4 bg-white text-primary-800 font-bold rounded-lg text-lg hover:bg-primary-50">
+      Start a Conversation
+      <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+      </svg>
+    </a>
+  </div>
+</section>

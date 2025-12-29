@@ -1,0 +1,271 @@
+# ==============================================================================
+# PROCESS MATTERS - Site Content
+# ==============================================================================
+# This file contains all the editable text content for your website.
+# Simply edit the text below and rebuild the site to see your changes.
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# HOME PAGE
+# ------------------------------------------------------------------------------
+home:
+  hero:
+    headline: "Building Capacity for Lasting Change"
+    subheadline: "We partner with nonprofit advocacy organizations to strengthen their teams, clarify their purpose, and amplify their impact."
+    cta_primary: "Work With Us"
+    cta_primary_link: "/contact/"
+    cta_secondary: "Learn More"
+    cta_secondary_link: "/what-we-do/"
+  
+  intro:
+    title: "Your mission deserves a strong foundation"
+    text: >-
+      Nonprofit advocacy groups face unique challenges. You're working to change 
+      systems, shift policies, and transform communities—all while building and 
+      sustaining an effective organization. Process Matters provides the strategic 
+      support you need to align your people with your purpose and create lasting change.
+
+  value_props:
+    - title: "Strategic Coaching"
+      description: "One-on-one and team coaching to develop leadership capacity and navigate complex challenges."
+      icon: "coaching"
+    - title: "Expert Facilitation"
+      description: "Skillful facilitation of meetings, retreats, and strategic planning sessions that produce real results."
+      icon: "facilitation"
+    - title: "Capacity Building"
+      description: "Comprehensive organizational development to strengthen your infrastructure for long-term impact."
+      icon: "capacity"
+
+  testimonial:
+    quote: "Process Matters helped us transform from a scrappy startup into a professionally-run organization without losing our passion or purpose."
+    author: "Executive Director"
+    organization: "National Advocacy Coalition"
+
+# ------------------------------------------------------------------------------
+# WHO WE ARE PAGE
+# ------------------------------------------------------------------------------
+who_we_are:
+  hero:
+    headline: "Who We Are"
+    subheadline: "Dedicated partners in your mission to create positive change"
+
+  story:
+    title: "Our Story"
+    paragraphs:
+      - >-
+        Process Matters was founded on a simple belief: the process of how 
+        organizations work is just as important as what they're working toward. 
+        We've seen too many mission-driven organizations struggle not because 
+        their cause wasn't worthy, but because they lacked the internal 
+        infrastructure to sustain their impact.
+      - >-
+        With decades of combined experience in nonprofit leadership, organizational 
+        development, and advocacy work, we understand the unique pressures and 
+        opportunities that advocacy organizations face. We've been in your shoes—
+        leading campaigns, managing teams, building coalitions, and fighting for change.
+      - >-
+        Today, we channel that experience into helping organizations like yours 
+        become more effective, resilient, and impactful. We believe that when 
+        people are aligned with purpose, extraordinary things become possible.
+
+  values:
+    title: "Our Values"
+    items:
+      - title: "Impact First"
+        description: "Every engagement is designed to create meaningful, measurable change for your organization and the communities you serve."
+      - title: "Authentic Partnership"
+        description: "We work alongside you, not above you. Your expertise in your mission combined with our expertise in process creates powerful results."
+      - title: "Sustainable Change"
+        description: "We build capacity that lasts long after our engagement ends. Our goal is to make ourselves unnecessary."
+      - title: "Inclusive Excellence"
+        description: "We believe diverse perspectives strengthen organizations. We center equity in all our work."
+
+  approach:
+    title: "Our Approach"
+    text: >-
+      We meet you where you are. Whether you're a grassroots organization taking 
+      your first steps toward formalization or an established nonprofit ready to 
+      scale your impact, we tailor our approach to your specific context, culture, 
+      and goals. We believe in evidence-based practices, but we also know that 
+      every organization is unique.
+
+# ------------------------------------------------------------------------------
+# WHAT WE DO PAGE
+# ------------------------------------------------------------------------------
+what_we_do:
+  hero:
+    headline: "What We Do"
+    subheadline: "Comprehensive support to strengthen your organization from the inside out"
+
+  intro:
+    text: >-
+      We offer three interconnected service areas designed to meet you wherever 
+      you are in your organizational journey. Whether you need targeted coaching, 
+      skilled facilitation, or comprehensive capacity building, we bring expertise 
+      and passion to every engagement.
+
+  services:
+    - title: "Coaching"
+      slug: "coaching"
+      tagline: "Develop leaders. Navigate complexity."
+      description: >-
+        Leadership in advocacy organizations requires a unique blend of skills—
+        strategic thinking, coalition building, team management, and personal 
+        resilience. Our coaching services help leaders at all levels develop these 
+        capabilities while navigating the specific challenges they face.
+      offerings:
+        - "Executive coaching for EDs and senior leaders"
+        - "Leadership development for emerging leaders"
+        - "Team coaching for leadership teams"
+        - "Transition coaching for new leaders"
+        - "Board chair coaching"
+      outcomes:
+        - "Greater clarity in decision-making"
+        - "Improved team dynamics and communication"
+        - "Enhanced resilience and work-life sustainability"
+        - "Stronger strategic thinking capabilities"
+
+    - title: "Facilitation"
+      slug: "facilitation"
+      tagline: "Transform meetings into momentum."
+      description: >-
+        The right facilitation can transform a routine meeting into a breakthrough 
+        moment. We bring expertise in designing and facilitating sessions that 
+        engage participants, surface diverse perspectives, and produce actionable 
+        outcomes. From board retreats to coalition convenings, we create the 
+        conditions for productive dialogue and decision-making.
+      offerings:
+        - "Strategic planning retreats"
+        - "Board retreats and development sessions"
+        - "Team building and alignment sessions"
+        - "Coalition and partnership convenings"
+        - "Conflict resolution and difficult conversations"
+        - "Stakeholder engagement processes"
+      outcomes:
+        - "Clear strategic direction and priorities"
+        - "Stronger alignment across stakeholders"
+        - "Improved meeting culture and productivity"
+        - "Resolved conflicts and rebuilt trust"
+
+    - title: "Organizational Capacity Building"
+      slug: "capacity-building"
+      tagline: "Build infrastructure for lasting impact."
+      description: >-
+        Sustainable impact requires strong organizational infrastructure. We partner 
+        with organizations to assess their current capacity, identify growth areas, 
+        and implement systems and practices that support their mission for the long 
+        term. Our capacity building work is always customized to your organization's 
+        unique context and goals.
+      offerings:
+        - "Organizational assessments and diagnostics"
+        - "Governance strengthening and board development"
+        - "Strategic planning and implementation support"
+        - "Team structure and role clarity"
+        - "Performance management systems"
+        - "Succession planning"
+        - "Culture and values alignment"
+      outcomes:
+        - "Clearer roles, responsibilities, and accountability"
+        - "More effective governance and board engagement"
+        - "Stronger organizational culture"
+        - "Systems that scale with your growth"
+
+  process:
+    title: "How We Work"
+    steps:
+      - title: "Listen & Learn"
+        description: "We start by deeply understanding your organization—your mission, your people, your challenges, and your aspirations."
+      - title: "Design & Customize"
+        description: "Based on what we learn, we design an engagement tailored to your specific needs and context."
+      - title: "Deliver & Support"
+        description: "We execute our work with excellence, providing hands-on support throughout the process."
+      - title: "Sustain & Grow"
+        description: "We ensure the changes stick by building internal capacity and providing follow-up support as needed."
+
+# ------------------------------------------------------------------------------
+# WHO WE WORK WITH PAGE
+# ------------------------------------------------------------------------------
+who_we_work_with:
+  hero:
+    headline: "Who We Work With"
+    subheadline: "Partnering with organizations committed to positive change"
+
+  intro:
+    title: "Our Clients"
+    text: >-
+      We work with nonprofit advocacy organizations of all sizes who share a 
+      commitment to making the world a better place. Our clients are tackling 
+      some of the most pressing issues of our time—from environmental justice 
+      to voting rights, from healthcare access to economic equity.
+
+  sectors:
+    title: "Sectors We Serve"
+    items:
+      - "Environmental & Climate Justice"
+      - "Civil Rights & Racial Justice"
+      - "Voting Rights & Democracy"
+      - "Healthcare Access & Equity"
+      - "Economic Justice & Workers' Rights"
+      - "Immigration & Refugee Rights"
+      - "Education Equity"
+      - "Criminal Justice Reform"
+      - "Housing & Homelessness"
+      - "LGBTQ+ Rights"
+
+  org_types:
+    title: "Organization Types"
+    items:
+      - title: "Grassroots Organizations"
+        description: "Community-based groups building power from the ground up"
+      - title: "State & National Advocacy Groups"
+        description: "Organizations working to change policy at scale"
+      - title: "Coalitions & Networks"
+        description: "Alliances of organizations working toward shared goals"
+      - title: "Social Justice Foundations"
+        description: "Funders seeking to strengthen their grantees"
+
+  ideal_client:
+    title: "We're a Good Fit If..."
+    items:
+      - "You're committed to your mission and ready to invest in your organization"
+      - "You believe that strong processes lead to strong outcomes"
+      - "You're open to honest feedback and willing to embrace change"
+      - "You value collaboration and partnership"
+      - "You're ready to do the work—we'll guide you, but transformation requires your engagement"
+
+  testimonials:
+    - quote: "Process Matters understood our movement context in ways that other consultants simply didn't. They helped us grow without losing our soul."
+      author: "Organizing Director"
+      organization: "State Environmental Coalition"
+    - quote: "The strategic planning process was the most productive our board has ever experienced. We left with real clarity and genuine buy-in."
+      author: "Board Chair"
+      organization: "Regional Health Equity Network"
+
+# ------------------------------------------------------------------------------
+# CONTACT PAGE
+# ------------------------------------------------------------------------------
+contact:
+  hero:
+    headline: "Let's Connect"
+    subheadline: "Ready to strengthen your organization? We'd love to hear from you."
+
+  intro:
+    text: >-
+      Whether you have a specific project in mind or just want to explore how 
+      we might work together, we're here to help. Reach out using the form below 
+      or contact us directly.
+
+  cta:
+    title: "Start a Conversation"
+    text: >-
+      Tell us about your organization and what you're hoping to accomplish. 
+      We'll schedule a free initial consultation to explore whether we're a 
+      good fit for working together.
+
+  form_fields:
+    name: "Your Name"
+    email: "Email Address"
+    organization: "Organization Name"
+    phone: "Phone Number (optional)"
+    message: "Tell us about your organization and how we might help"
+    submit: "Send Message"
